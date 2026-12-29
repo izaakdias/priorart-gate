@@ -1,0 +1,3245 @@
+[
+ {
+  "id": "US11669562B2",
+  "title": "Method of clustering photos for digital picture frames with split screen display",
+  "priority": "2013-10-10",
+  "family": [
+   "US10824666B2",
+   "US11669562B2",
+   "US12093303B2",
+   "US12681981B2",
+   "US20210048965A1",
+   "US20230259546A1",
+   "US20240378233A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "US12131092B2",
+    "published": "2024-10-29",
+    "title": "Method for sharing photos from photo clusters to digital picture frames",
+    "priority": "2013-10-10"
+   },
+   {
+    "rank": 2,
+    "id": "US12572585B2",
+    "published": "2026-03-10",
+    "title": "Digital picture frame content clustering",
+    "priority": "2013-10-10"
+   },
+   {
+    "rank": 3,
+    "id": "US12739326B2",
+    "published": "2026-09-15",
+    "title": "Gifted digital picture frame",
+    "priority": "2013-10-10"
+   },
+   {
+    "rank": 4,
+    "id": "US10430986B2",
+    "published": "2019-10-01",
+    "title": "Clustering photographs for display on a digital picture frame",
+    "priority": "2013-10-10"
+   },
+   {
+    "rank": 5,
+    "id": "US10820293B2",
+    "published": "2020-10-27",
+    "title": "Digital picture frame with improved display of community photographs",
+    "priority": "2013-10-10"
+   },
+   {
+    "rank": 6,
+    "id": "US12681981B2",
+    "published": "2026-07-14",
+    "title": "Displaying two adjacent photos on a single split screen digital picture frame",
+    "priority": null
+   },
+   {
+    "rank": 7,
+    "id": "US12801656B2",
+    "published": "2026-11-17",
+    "title": "Trend detection in clustered photos for digital picture frames",
+    "priority": "2013-10-10"
+   },
+   {
+    "rank": 8,
+    "id": "US20250254243A1",
+    "published": "2025-08-07",
+    "title": "Gifted digital picture frame with preloaded message capabilities",
+    "priority": "2013-10-10"
+   }
+  ]
+ },
+ {
+  "id": "US11101029B2",
+  "title": "Systems and methods for predicting medications to prescribe to a patient based on machine learning",
+  "priority": "2018-07-17",
+  "family": [
+   "US11087864B2",
+   "US11101029B2",
+   "US20200027539A1",
+   "US20200027545A1",
+   "US20200027556A1",
+   "US20200027567A1",
+   "US20210335469A1",
+   "US20210358588A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "US20210358588A1",
+    "published": "2021-11-18",
+    "title": "Systems and Methods for Predicting Medications to Prescribe to a Patient Based on Machine Learning",
+    "priority": null
+   },
+   {
+    "rank": 2,
+    "id": "US12632654B2",
+    "published": "2026-05-19",
+    "title": "Systems and methods for classification of textual works",
+    "priority": "2020-06-25"
+   },
+   {
+    "rank": 3,
+    "id": "US20230253122A1",
+    "published": "2023-08-10",
+    "title": "Systems and methods for generating a genotypic causal model of a disease state",
+    "priority": "2019-10-02"
+   },
+   {
+    "rank": 4,
+    "id": "US11075008B2",
+    "published": "2021-07-27",
+    "title": "Generating drug repositioning hypotheses based on integrating multiple aspects of drug similarity and disease similarity",
+    "priority": "2014-11-14"
+   },
+   {
+    "rank": 5,
+    "id": "CN111863281B",
+    "published": "2021-08-06",
+    "title": "A personalized drug adverse reaction prediction system, equipment and medium",
+    "priority": "2020-07-29"
+   },
+   {
+    "rank": 6,
+    "id": "US11625935B2",
+    "published": "2023-04-11",
+    "title": "Systems and methods for classification of scholastic works",
+    "priority": "2020-06-25"
+   },
+   {
+    "rank": 7,
+    "id": "JP2023544335A",
+    "published": "2023-10-23",
+    "title": "Adaptive training system and method for machine learning models",
+    "priority": "2020-10-02"
+   },
+   {
+    "rank": 8,
+    "id": "US11836173B2",
+    "published": "2023-12-05",
+    "title": "Apparatus and method for generating a schema",
+    "priority": "2021-05-26"
+   },
+   {
+    "rank": 9,
+    "id": "US20190026655A1",
+    "published": "2019-01-24",
+    "title": "Machine Learning System for Patient Similarity",
+    "priority": "2017-07-19"
+   },
+   {
+    "rank": 10,
+    "id": "US11594316B2",
+    "published": "2023-02-28",
+    "title": "Methods and systems for nutritional recommendation using artificial intelligence analysis of immune impacts",
+    "priority": "2020-05-04"
+   },
+   {
+    "rank": 11,
+    "id": "US20230223132A1",
+    "published": "2023-07-13",
+    "title": "Methods and systems for nutritional recommendation using artificial intelligence analysis of immune impacts",
+    "priority": "2020-05-04"
+   },
+   {
+    "rank": 12,
+    "id": "US10910112B2",
+    "published": "2021-02-02",
+    "title": "Apparatus for patient record identification",
+    "priority": "2017-12-04"
+   },
+   {
+    "rank": 13,
+    "id": "US11972296B1",
+    "published": "2024-04-30",
+    "title": "Methods and apparatuses for intelligently determining and implementing distinct routines for entities",
+    "priority": "2023-05-03"
+   }
+  ]
+ },
+ {
+  "id": "US11494219B2",
+  "title": "Encryption and remote attestation of containers",
+  "priority": "2020-02-26",
+  "family": [
+   "US11494219B2",
+   "US20210263759A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "US20210263759A1",
+    "published": "2021-08-26",
+    "title": "Encryption and remote attestation of containers",
+    "priority": null
+   },
+   {
+    "rank": 2,
+    "id": "EP3111618B1",
+    "published": "2020-11-25",
+    "title": "Securing client-specified credentials at cryptographically attested resources",
+    "priority": "2014-02-24"
+   },
+   {
+    "rank": 3,
+    "id": "US11088846B2",
+    "published": "2021-08-10",
+    "title": "Key rotating trees with split counters for efficient hardware replay protection",
+    "priority": "2019-03-28"
+   },
+   {
+    "rank": 4,
+    "id": "AU2020234675B2",
+    "published": "2022-11-24",
+    "title": "Binding secure keys of secure guests to a hardware security module",
+    "priority": "2019-03-08"
+   },
+   {
+    "rank": 5,
+    "id": "JP7795280B2",
+    "published": "2026-01-07",
+    "title": "Sensitive Data Encryption",
+    "priority": "2021-07-27"
+   },
+   {
+    "rank": 6,
+    "id": "JP7546675B2",
+    "published": "2024-09-06",
+    "title": "Binding a Security Module&#39;s Secured Object to a Secured Guest",
+    "priority": "2020-01-29"
+   },
+   {
+    "rank": 7,
+    "id": "US12783639B2",
+    "published": "2026-11-03",
+    "title": "Confidential computing techniques for data clean rooms",
+    "priority": "2023-08-15"
+   },
+   {
+    "rank": 8,
+    "id": "US10230738B2",
+    "published": "2019-03-12",
+    "title": "Procedure for platform enforced secure storage in infrastructure clouds",
+    "priority": null
+   },
+   {
+    "rank": 9,
+    "id": "US11755721B2",
+    "published": "2023-09-12",
+    "title": "Trusted workload execution",
+    "priority": "2021-10-25"
+   },
+   {
+    "rank": 10,
+    "id": "CN117056943B",
+    "published": "2026-11-06",
+    "title": "Data processing method, system, device and readable storage medium",
+    "priority": "2022-05-07"
+   },
+   {
+    "rank": 11,
+    "id": "EP4548206B1",
+    "published": "2026-11-04",
+    "title": "Isolated runtime environments for securing secrets used to access remote resources from compute instances",
+    "priority": "2022-06-30"
+   },
+   {
+    "rank": 12,
+    "id": "CN111967065B",
+    "published": "2023-10-27",
+    "title": "A data protection method, processor and electronic device",
+    "priority": "2020-08-17"
+   },
+   {
+    "rank": 13,
+    "id": "TWI806622B",
+    "published": "2023-06-21",
+    "title": "Storing diagnostic state of secure virtual machines",
+    "priority": "2021-09-14"
+   },
+   {
+    "rank": 14,
+    "id": "US10491387B2",
+    "published": "2019-11-26",
+    "title": "End-to-end encryption of a block storage device with protected key",
+    "priority": null
+   },
+   {
+    "rank": 15,
+    "id": "US11645092B1",
+    "published": "2023-05-09",
+    "title": "Building and deploying an application",
+    "priority": "2021-10-25"
+   },
+   {
+    "rank": 16,
+    "id": "CN122547460A",
+    "published": "2026-08-11",
+    "title": "Confidential container creation methods, electronic devices, storage media, and computer program products",
+    "priority": "2026-04-17"
+   },
+   {
+    "rank": 17,
+    "id": "HK40057637B",
+    "published": "2026-05-29",
+    "title": "Binding secure keys of secure guests to a hardware security module",
+    "priority": "2019-03-08"
+   }
+  ]
+ },
+ {
+  "id": "US11794488B2",
+  "title": "Cradle apparatus and printing device interface",
+  "priority": "2015-02-16",
+  "family": [
+   "US10252554B2",
+   "US11794488B2",
+   "US12427796B2",
+   "US20160236493A1",
+   "US20170182818A1",
+   "US20190193437A1",
+   "US20240051308A1",
+   "US9623690B2",
+   "WO2016133859A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "US12427796B2",
+    "published": "2025-09-30",
+    "title": "Cradle apparatus and printing device interface",
+    "priority": null
+   },
+   {
+    "rank": 2,
+    "id": "US11093725B2",
+    "published": "2021-08-17",
+    "title": "Finger wearable scanner and related methods",
+    "priority": "2019-02-26"
+   },
+   {
+    "rank": 3,
+    "id": "CN107368151B",
+    "published": "2021-04-13",
+    "title": "Connector assembly for electronic device",
+    "priority": "2013-03-15"
+   },
+   {
+    "rank": 4,
+    "id": "US9895917B2",
+    "published": "2018-02-20",
+    "title": "Printer mobility and scalability",
+    "priority": "2010-04-12"
+   },
+   {
+    "rank": 5,
+    "id": "US8873233B2",
+    "published": "2014-10-28",
+    "title": "Vehicle dock for ruggedized tablet",
+    "priority": null
+   },
+   {
+    "rank": 6,
+    "id": "EP3056965B1",
+    "published": "2018-08-01",
+    "title": "Commodity sales data processing apparatus",
+    "priority": "2015-02-10"
+   },
+   {
+    "rank": 7,
+    "id": "US7306386B2",
+    "published": "2007-12-11",
+    "title": "Docking station and associated method for docking a portable printer",
+    "priority": null
+   },
+   {
+    "rank": 8,
+    "id": "US9823702B2",
+    "published": "2017-11-21",
+    "title": "Electronic device having a detachable tablet",
+    "priority": "2013-03-29"
+   },
+   {
+    "rank": 9,
+    "id": "EP2151736A2",
+    "published": "2010-02-10",
+    "title": "Handheld terminal with individually replaceable components",
+    "priority": null
+   },
+   {
+    "rank": 10,
+    "id": "US20080100518A1",
+    "published": "2008-05-01",
+    "title": "Electronic device detachable antenna assembly",
+    "priority": null
+   },
+   {
+    "rank": 11,
+    "id": "US20140355210A1",
+    "published": "2014-12-04",
+    "title": "Stand for electronic device and electronic device",
+    "priority": null
+   },
+   {
+    "rank": 12,
+    "id": "US6898074B2",
+    "published": "2005-05-24",
+    "title": "Buckling-up structure for battery lid of electronic device",
+    "priority": null
+   },
+   {
+    "rank": 13,
+    "id": "TW201336375A",
+    "published": "2013-09-01",
+    "title": "Handheld electronic device",
+    "priority": null
+   }
+  ]
+ },
+ {
+  "id": "US11485931B2",
+  "title": "Isobutyric ester compound having formyloxy group at α-position, fragrance composition, and use thereof as fragrance",
+  "priority": "2018-06-26",
+  "family": [
+   "CN112352037A",
+   "CN112352037B",
+   "EP3816270A1",
+   "EP3816270A4",
+   "JP7310814B2",
+   "JPWO2020004467A1",
+   "US11485931B2",
+   "US20210269742A1",
+   "WO2020004467A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "US11326125B2",
+    "published": "2022-05-10",
+    "title": "Isobutyric ester compound having acetoxy group at alpha-position, fragrance composition, and use thereof as fragrance",
+    "priority": "2018-06-26"
+   },
+   {
+    "rank": 2,
+    "id": "US11441098B2",
+    "published": "2022-09-13",
+    "title": "α-hydroxyisobutyrate ester compound, fragrance composition, and use thereof as fragrance",
+    "priority": "2018-06-26"
+   },
+   {
+    "rank": 3,
+    "id": "US11401483B2",
+    "published": "2022-08-02",
+    "title": "Isobutyric ester compound having butyryloxy group or pivaloyloxy group at α-position and fragrance composition",
+    "priority": "2018-06-26"
+   },
+   {
+    "rank": 4,
+    "id": "US12162833B2",
+    "published": "2024-12-10",
+    "title": "Isobutyric acid ester compound having n-butyryloxy at α-position, perfume composition, and use as perfume",
+    "priority": "2019-02-27"
+   },
+   {
+    "rank": 5,
+    "id": "US11485932B2",
+    "published": "2022-11-01",
+    "title": "Isobutyric ester compound having propanoyloxy group at alpha-position, fragrance composition, and use thereof as fragrance",
+    "priority": "2018-06-26"
+   },
+   {
+    "rank": 6,
+    "id": "US20210269742A1",
+    "published": "2021-09-02",
+    "title": "Isobutyric ester compound having formyloxy group at alpha-position, fragrance composition, and use thereof as fragrance",
+    "priority": null
+   },
+   {
+    "rank": 7,
+    "id": "US12565471B2",
+    "published": "2026-03-03",
+    "title": "Isobutyrate ester compound having carbonate group at alpha-position, and fragrance composition",
+    "priority": "2019-12-24"
+   },
+   {
+    "rank": 8,
+    "id": "US11479738B2",
+    "published": "2022-10-25",
+    "title": "Fragrance composition containing alpha-methoxyisobutyric ester compound, and use thereof as fragrance",
+    "priority": "2018-06-26"
+   },
+   {
+    "rank": 9,
+    "id": "US12522781B2",
+    "published": "2026-01-13",
+    "title": "Alpha-hydroxyisobutyric acid ester compound and fragrance composition",
+    "priority": "2019-12-24"
+   },
+   {
+    "rank": 10,
+    "id": "EP2639218A1",
+    "published": "2013-09-18",
+    "title": "Novel carboxylic acid ester compound and production therefor, and perfume composition thereof",
+    "priority": null
+   },
+   {
+    "rank": 11,
+    "id": "JP7845360B2",
+    "published": "2026-04-14",
+    "title": "Isobutyric acid ester compounds having an alkenoyloxy group at the α-position, fragrance compositions, and use as fragrances",
+    "priority": "2021-05-28"
+   }
+  ]
+ },
+ {
+  "id": "US11778020B2",
+  "title": "Computer system and scale-up management method",
+  "priority": "2022-01-12",
+  "family": [
+   "JP2023102641A",
+   "US11778020B2",
+   "US20230224362A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "US8516191B2",
+    "published": "2013-08-20",
+    "title": "Storage system and method of managing a storage system using a management apparatus",
+    "priority": null
+   },
+   {
+    "rank": 2,
+    "id": "US7992032B2",
+    "published": "2011-08-02",
+    "title": "Cluster system and failover method for cluster system",
+    "priority": null
+   },
+   {
+    "rank": 3,
+    "id": "US8595364B2",
+    "published": "2013-11-26",
+    "title": "System and method for automatic storage load balancing in virtual server environments",
+    "priority": null
+   },
+   {
+    "rank": 4,
+    "id": "US9582221B2",
+    "published": "2017-02-28",
+    "title": "Virtualization-aware data locality in distributed data processing",
+    "priority": null
+   },
+   {
+    "rank": 5,
+    "id": "JP6054522B2",
+    "published": "2016-12-27",
+    "title": "Integrated storage / VDI provisioning method",
+    "priority": null
+   },
+   {
+    "rank": 6,
+    "id": "US10838829B2",
+    "published": "2020-11-17",
+    "title": "Method and apparatus for loading data from a mirror server and a non-transitory computer readable storage medium",
+    "priority": null
+   },
+   {
+    "rank": 7,
+    "id": "US9400664B2",
+    "published": "2016-07-26",
+    "title": "Method and apparatus for offloading storage workload",
+    "priority": null
+   },
+   {
+    "rank": 8,
+    "id": "US10437642B2",
+    "published": "2019-10-08",
+    "title": "Management system for computer system",
+    "priority": null
+   },
+   {
+    "rank": 9,
+    "id": "US10838754B2",
+    "published": "2020-11-17",
+    "title": "Virtualized systems having hardware interface services for controlling hardware",
+    "priority": null
+   },
+   {
+    "rank": 10,
+    "id": "US20160156568A1",
+    "published": "2016-06-02",
+    "title": "Computer system and computer resource allocation management method",
+    "priority": null
+   },
+   {
+    "rank": 11,
+    "id": "US20130227585A1",
+    "published": "2013-08-29",
+    "title": "Computer system and processing control method",
+    "priority": null
+   },
+   {
+    "rank": 12,
+    "id": "US8954706B2",
+    "published": "2015-02-10",
+    "title": "Storage apparatus, computer system, and control method for storage apparatus",
+    "priority": null
+   },
+   {
+    "rank": 13,
+    "id": "US11199972B2",
+    "published": "2021-12-14",
+    "title": "Information processing system and volume allocation method",
+    "priority": null
+   },
+   {
+    "rank": 14,
+    "id": "US20230224362A1",
+    "published": "2023-07-13",
+    "title": "Computer system and scale-up management method",
+    "priority": null
+   },
+   {
+    "rank": 15,
+    "id": "US20220308794A1",
+    "published": "2022-09-29",
+    "title": "Distributed storage system and management method",
+    "priority": "2021-03-26"
+   },
+   {
+    "rank": 16,
+    "id": "JP2008293117A",
+    "published": "2008-12-04",
+    "title": "Virtual machine performance monitoring method and apparatus using the method",
+    "priority": null
+   },
+   {
+    "rank": 17,
+    "id": "US10990373B2",
+    "published": "2021-04-27",
+    "title": "Service managers and firmware version selections in distributed computing systems",
+    "priority": null
+   },
+   {
+    "rank": 18,
+    "id": "US20200326956A1",
+    "published": "2020-10-15",
+    "title": "Computing nodes performing automatic remote boot operations",
+    "priority": null
+   },
+   {
+    "rank": 19,
+    "id": "US20190324741A1",
+    "published": "2019-10-24",
+    "title": "Virtual appliance upgrades in high-availability (ha) computing clusters",
+    "priority": null
+   },
+   {
+    "rank": 20,
+    "id": "US10747567B2",
+    "published": "2020-08-18",
+    "title": "Cluster check services for computing clusters",
+    "priority": null
+   },
+   {
+    "rank": 21,
+    "id": "JP6244496B2",
+    "published": "2017-12-06",
+    "title": "Server storage system management system and management method",
+    "priority": null
+   },
+   {
+    "rank": 22,
+    "id": "US10642718B2",
+    "published": "2020-05-05",
+    "title": "Framework for testing distributed systems",
+    "priority": null
+   },
+   {
+    "rank": 23,
+    "id": "JP5597293B2",
+    "published": "2014-10-01",
+    "title": "Computer system and program",
+    "priority": null
+   },
+   {
+    "rank": 24,
+    "id": "WO2008049738A1",
+    "published": "2008-05-02",
+    "title": "On-demand personal computer provisioning system and method",
+    "priority": null
+   },
+   {
+    "rank": 25,
+    "id": "US20230185632A1",
+    "published": "2023-06-15",
+    "title": "Management system, data rebalancing management method, and recording medium",
+    "priority": "2021-12-13"
+   }
+  ]
+ },
+ {
+  "id": "US11627753B2",
+  "title": "Solubilized steviol glycoside compositions",
+  "priority": "2014-02-21",
+  "family": [
+   "US10772346B2",
+   "US11627753B2",
+   "US11730181B2",
+   "US20150237901A1",
+   "US20200120967A1",
+   "US20200120968A1",
+   "WO2015127297A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "US11730181B2",
+    "published": "2023-08-22",
+    "title": "Solubilized steviol glycoside compositions",
+    "priority": null
+   },
+   {
+    "rank": 2,
+    "id": "US11647772B2",
+    "published": "2023-05-16",
+    "title": "Sweetener compositions",
+    "priority": "2014-02-21"
+   },
+   {
+    "rank": 3,
+    "id": "AU2023202698B2",
+    "published": "2025-05-29",
+    "title": "Sweetness and taste improvement of steviol glycoside or mogroside sweeteners with flavonoids",
+    "priority": "2016-03-28"
+   },
+   {
+    "rank": 4,
+    "id": "EP3614860B1",
+    "published": "2025-07-02",
+    "title": "Sweetness and taste improvement of steviol glycoside and mogroside sweeteners with dihydrochalcones",
+    "priority": "2017-04-25"
+   },
+   {
+    "rank": 5,
+    "id": "JP7810687B2",
+    "published": "2026-02-03",
+    "title": "Concentrates and uses, including stevia blends",
+    "priority": "2018-03-14"
+   },
+   {
+    "rank": 6,
+    "id": "US11985995B2",
+    "published": "2024-05-21",
+    "title": "Methods of freeze drying compositions containing rebaudioside M and rebaudioside D",
+    "priority": "2016-05-10"
+   },
+   {
+    "rank": 7,
+    "id": "US12077556B2",
+    "published": "2024-09-03",
+    "title": "Process for preparing concentrated solutions of steviol glycosides, and uses",
+    "priority": "2018-05-17"
+   },
+   {
+    "rank": 8,
+    "id": "WO2016112129A1",
+    "published": "2016-07-14",
+    "title": "Compositions and methods for sweeteners",
+    "priority": "2015-01-06"
+   },
+   {
+    "rank": 9,
+    "id": "AU2024227157B2",
+    "published": "2026-10-15",
+    "title": "Process for preparing concentrated solutions of steviol glycosides and mogrosides, and uses.",
+    "priority": "2017-11-28"
+   },
+   {
+    "rank": 10,
+    "id": "US12520863B2",
+    "published": "2026-01-13",
+    "title": "Compositions used for sweetened substances",
+    "priority": "2014-02-21"
+   },
+   {
+    "rank": 11,
+    "id": "EP4342305B1",
+    "published": "2026-06-03",
+    "title": "Methods for improving the solubility of steviol glycoside mixtures, and uses",
+    "priority": "2018-04-30"
+   }
+  ]
+ },
+ {
+  "id": "US11161571B2",
+  "title": "Method of securing and transferring a load between a vessel and an offshore installation and an apparatus therefor",
+  "priority": "2019-04-01",
+  "family": [
+   "CN111791991A",
+   "CN111791991B",
+   "DK180667B1",
+   "DK181006B1",
+   "DK201900391A1",
+   "DK202100345A1",
+   "DK3947823T3",
+   "EP3947823A1",
+   "EP3947823A4",
+   "EP3947823B1",
+   "ES3058893T3",
+   "FI3947823T3",
+   "JP2022524224A",
+   "JP7126627B2",
+   "KR102401161B1",
+   "KR20210132718A",
+   "PL3947823T3",
+   "PT3947823T",
+   "SG11202110297TA",
+   "US11008073B2",
+   "US11161571B2",
+   "US20200309096A1",
+   "US20200309097A1",
+   "WO2020200380A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "US11560277B2",
+    "published": "2023-01-24",
+    "title": "Method of securing and transferring a load between a vessel and an offshore installation and an apparatus therefor",
+    "priority": "2019-04-01"
+   },
+   {
+    "rank": 2,
+    "id": "US11008073B2",
+    "published": "2021-05-18",
+    "title": "Method of securing and transferring a load between a vessel and an offshore installation and an apparatus therefor",
+    "priority": null
+   },
+   {
+    "rank": 3,
+    "id": "US11168666B1",
+    "published": "2021-11-09",
+    "title": "Jack-up platform with receiving space for a barge and method for offshore installation of a wind turbine",
+    "priority": "2020-10-29"
+   },
+   {
+    "rank": 4,
+    "id": "US20110129334A1",
+    "published": "2011-06-02",
+    "title": "Wind turbine holding and lifting system and movable operating platform above water",
+    "priority": null
+   },
+   {
+    "rank": 5,
+    "id": "KR20230151547A",
+    "published": "2023-11-01",
+    "title": "Semi-submersible service vessel and method for floating equipment",
+    "priority": "2021-03-30"
+   },
+   {
+    "rank": 6,
+    "id": "US12420894B2",
+    "published": "2025-09-23",
+    "title": "Systems and methods for a rack structure for a transport vessel adapted for use with an offshore self-elevating vessel",
+    "priority": "2021-05-06"
+   },
+   {
+    "rank": 7,
+    "id": "JP2025541278A",
+    "published": "2025-12-18",
+    "title": "Offshore floating intervention vessels intended to temporarily support offshore wind turbine platforms, associated assemblies and intervention methods",
+    "priority": "2022-12-20"
+   },
+   {
+    "rank": 8,
+    "id": "KR20260130603A",
+    "published": "2026-08-28",
+    "title": "Ships and methods of using ships",
+    "priority": "2023-12-20"
+   },
+   {
+    "rank": 9,
+    "id": "CN119329713A",
+    "published": "2025-01-21",
+    "title": "Transport and installation of floating structures for floating tension leg platforms",
+    "priority": "2023-07-21"
+   }
+  ]
+ },
+ {
+  "id": "US11613434B2",
+  "title": "Pallet building system",
+  "priority": "2011-10-17",
+  "family": [
+   "CN103988214A",
+   "CN103988214B",
+   "EP2769341A2",
+   "EP2769341B1",
+   "EP3104313A1",
+   "JP2014530158A",
+   "JP2018008824A",
+   "JP6204365B2",
+   "JP6360242B2",
+   "KR102004533B1",
+   "KR20140097183A",
+   "TW201345795A",
+   "TWI568643B",
+   "US10266349B2",
+   "US10442640B2",
+   "US10703585B2",
+   "US11613434B2",
+   "US20130282165A1",
+   "US20150166272A1",
+   "US20180257879A1",
+   "US20190248604A1",
+   "US20200039765A1",
+   "US20200331712A1",
+   "US8965559B2",
+   "US9969572B2",
+   "WO2013059366A2",
+   "WO2013059366A3"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "US10703585B2",
+    "published": "2020-07-07",
+    "title": "Pallet building system",
+    "priority": null
+   },
+   {
+    "rank": 2,
+    "id": "US12789384B2",
+    "published": "2026-11-10",
+    "title": "Pallet building system with flexible sequencing",
+    "priority": "2019-11-11"
+   },
+   {
+    "rank": 3,
+    "id": "US12441560B2",
+    "published": "2025-10-14",
+    "title": "Material handling system with palletization re-planning",
+    "priority": "2022-07-18"
+   },
+   {
+    "rank": 4,
+    "id": "CN107521986B",
+    "published": "2019-11-19",
+    "title": "Pallet builds system",
+    "priority": "2011-10-17"
+   },
+   {
+    "rank": 5,
+    "id": "CN118786395A",
+    "published": "2024-10-15",
+    "title": "Material handling system and method",
+    "priority": "2021-12-10"
+   },
+   {
+    "rank": 6,
+    "id": "KR20240122830A",
+    "published": "2024-08-13",
+    "title": "Material handling systems and methods",
+    "priority": "2021-12-10"
+   }
+  ]
+ },
+ {
+  "id": "US11072474B2",
+  "title": "Carton and blank therefor",
+  "priority": "2017-02-13",
+  "family": [
+   "AU2018217489A1",
+   "CA3053307A1",
+   "CN110248875A",
+   "EP3580138A1",
+   "EP3580138B1",
+   "ES2935538T3",
+   "KR20190118597A",
+   "MX2019009579A",
+   "US11072474B2",
+   "US20200039714A1",
+   "WO2018148627A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "US10850902B2",
+    "published": "2020-12-01",
+    "title": "Carton and blank therefor",
+    "priority": "2017-05-03"
+   },
+   {
+    "rank": 2,
+    "id": "US10710767B2",
+    "published": "2020-07-14",
+    "title": "Carton and blank therefor",
+    "priority": "2017-04-18"
+   },
+   {
+    "rank": 3,
+    "id": "US11220385B2",
+    "published": "2022-01-11",
+    "title": "Carton and blank therefor",
+    "priority": "2017-04-19"
+   },
+   {
+    "rank": 4,
+    "id": "US20240002122A1",
+    "published": "2024-01-04",
+    "title": "Carton and blank therefor",
+    "priority": "2016-08-08"
+   },
+   {
+    "rank": 5,
+    "id": "US20240359893A1",
+    "published": "2024-10-31",
+    "title": "Carton and blank therefor",
+    "priority": "2018-07-11"
+   },
+   {
+    "rank": 6,
+    "id": "US20210155389A1",
+    "published": "2021-05-27",
+    "title": "Carton and blank therefor",
+    "priority": "2017-06-30"
+   },
+   {
+    "rank": 7,
+    "id": "US20200039714A1",
+    "published": "2020-02-06",
+    "title": "Carton and blank therefor",
+    "priority": null
+   },
+   {
+    "rank": 8,
+    "id": "US11840386B2",
+    "published": "2023-12-12",
+    "title": "Carton and blank therefor",
+    "priority": "2017-05-18"
+   },
+   {
+    "rank": 9,
+    "id": "US11993439B2",
+    "published": "2024-05-28",
+    "title": "Carton and blank therefor",
+    "priority": "2020-06-03"
+   },
+   {
+    "rank": 10,
+    "id": "EP4021821B1",
+    "published": "2026-11-25",
+    "title": "Article carrier and blank therfor",
+    "priority": "2019-08-26"
+   },
+   {
+    "rank": 11,
+    "id": "US12280932B2",
+    "published": "2025-04-22",
+    "title": "Carton and blank therefor",
+    "priority": "2020-10-02"
+   },
+   {
+    "rank": 12,
+    "id": "US12157615B2",
+    "published": "2024-12-03",
+    "title": "Carton and blank therefor",
+    "priority": "2019-12-16"
+   },
+   {
+    "rank": 13,
+    "id": "CA3061011C",
+    "published": "2026-12-15",
+    "title": "Carton having display window and blank therefor",
+    "priority": "2017-04-18"
+   },
+   {
+    "rank": 14,
+    "id": "US20220112016A1",
+    "published": "2022-04-14",
+    "title": "Carton and blank therefor",
+    "priority": "2019-02-07"
+   }
+  ]
+ },
+ {
+  "id": "US11715580B2",
+  "title": "Seal mold divided structure for combination cable and method for manufacturing the same",
+  "priority": "2015-02-23",
+  "family": [
+   "CN107210596A",
+   "CN107210596B",
+   "DE112016000868B4",
+   "DE112016000868T5",
+   "JP2018512695A",
+   "JP6465988B2",
+   "KR20160102825A",
+   "US11715580B2",
+   "US20210210248A1",
+   "WO2016137199A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "US10196014B2",
+    "published": "2019-02-05",
+    "title": "Seal mold divided structure for combination cable and method for manufacturing the same",
+    "priority": "2015-02-23"
+   },
+   {
+    "rank": 2,
+    "id": "US20210210248A1",
+    "published": "2021-07-08",
+    "title": "Seal mold divided structure for combination cable and method for manufacturing the same",
+    "priority": null
+   },
+   {
+    "rank": 3,
+    "id": "JP6996416B2",
+    "published": "2022-01-17",
+    "title": "Wire harness and its manufacturing method",
+    "priority": "2018-05-11"
+   },
+   {
+    "rank": 4,
+    "id": "CN108879506B",
+    "published": "2022-04-15",
+    "title": "Water-blocking structure of cables and harnesses",
+    "priority": "2017-05-10"
+   },
+   {
+    "rank": 5,
+    "id": "KR102878774B1",
+    "published": "2025-10-31",
+    "title": "Manufacturing method of wheel speed sensor for vehicle",
+    "priority": "2021-01-20"
+   },
+   {
+    "rank": 6,
+    "id": "JP2015233013A",
+    "published": "2015-12-24",
+    "title": "Composite harness for vehicle",
+    "priority": "2012-04-20"
+   },
+   {
+    "rank": 7,
+    "id": "CN103807312A",
+    "published": "2014-05-21",
+    "title": "Protective cover unit and manufacturing method thereof",
+    "priority": null
+   },
+   {
+    "rank": 8,
+    "id": "KR102408251B1",
+    "published": "2022-06-13",
+    "title": "Parking brake actuator",
+    "priority": "2015-10-01"
+   },
+   {
+    "rank": 9,
+    "id": "JP7540570B2",
+    "published": "2024-08-27",
+    "title": "Wire Harness",
+    "priority": "2019-05-24"
+   },
+   {
+    "rank": 10,
+    "id": "KR102557295B1",
+    "published": "2023-07-20",
+    "title": "Motor and Brake apparatus having the same",
+    "priority": "2015-09-30"
+   },
+   {
+    "rank": 11,
+    "id": "JP7355197B2",
+    "published": "2023-10-03",
+    "title": "wire harness",
+    "priority": "2019-07-29"
+   },
+   {
+    "rank": 12,
+    "id": "US9527231B2",
+    "published": "2016-12-27",
+    "title": "Wire bundle overmold structure",
+    "priority": "2014-04-24"
+   },
+   {
+    "rank": 13,
+    "id": "US9742103B2",
+    "published": "2017-08-22",
+    "title": "Connector",
+    "priority": "2014-09-17"
+   },
+   {
+    "rank": 14,
+    "id": "US20110186367A1",
+    "published": "2011-08-04",
+    "title": "Electric motor, electric vehicle, and manufacturing method of electric motor",
+    "priority": null
+   },
+   {
+    "rank": 15,
+    "id": "CN108367735A",
+    "published": "2018-08-03",
+    "title": "Wiper motor and method for manufacturing wiper motor",
+    "priority": "2015-12-17"
+   },
+   {
+    "rank": 16,
+    "id": "WO2020214074A1",
+    "published": "2020-10-22",
+    "title": "A rotary electric machine and a vehicle provided therewith",
+    "priority": "2019-04-16"
+   },
+   {
+    "rank": 17,
+    "id": "JP2019208325A",
+    "published": "2019-12-05",
+    "title": "Branch part holder and wire harness",
+    "priority": "2018-05-30"
+   },
+   {
+    "rank": 18,
+    "id": "JP7238949B2",
+    "published": "2023-03-14",
+    "title": "wire harness",
+    "priority": "2018-05-11"
+   },
+   {
+    "rank": 19,
+    "id": "CN223729095U",
+    "published": "2025-12-26",
+    "title": "An EPB caliper motor plug socket",
+    "priority": "2024-12-30"
+   },
+   {
+    "rank": 20,
+    "id": "JP7236618B2",
+    "published": "2023-03-10",
+    "title": "wire harness",
+    "priority": "2019-07-29"
+   },
+   {
+    "rank": 21,
+    "id": "CN214013200U",
+    "published": "2021-08-20",
+    "title": "Connector assembly and sensor assembly comprising same",
+    "priority": "2020-12-24"
+   },
+   {
+    "rank": 22,
+    "id": "JP2026069307A",
+    "published": "2026-04-23",
+    "title": "Wire harness",
+    "priority": "2024-10-11"
+   },
+   {
+    "rank": 23,
+    "id": "CN122370756A",
+    "published": "2026-07-10",
+    "title": "Wiring member and method for manufacturing wiring member",
+    "priority": "2025-01-08"
+   },
+   {
+    "rank": 24,
+    "id": "KR102474764B1",
+    "published": "2022-12-06",
+    "title": "Parking brake actuator and vehicle having the same",
+    "priority": "2016-01-18"
+   },
+   {
+    "rank": 25,
+    "id": "KR102483569B1",
+    "published": "2023-01-02",
+    "title": "Motor apparatus and manufacturing method thereof",
+    "priority": "2015-09-10"
+   }
+  ]
+ },
+ {
+  "id": "US11644540B2",
+  "title": "Optical scanning device, photoreceiver device, and photodetection system",
+  "priority": "2017-04-20",
+  "family": [
+   "CN110366699A",
+   "CN110366699B",
+   "EP3614202A1",
+   "EP3614202A4",
+   "EP3614202B1",
+   "JP7162266B2",
+   "JPWO2018193723A1",
+   "US11644540B2",
+   "US20200003873A1",
+   "WO2018193723A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "US10649073B2",
+    "published": "2020-05-12",
+    "title": "Optical scanning system including optical scanning device and photoreceiver device",
+    "priority": "2017-03-15"
+   },
+   {
+    "rank": 2,
+    "id": "US12339400B2",
+    "published": "2025-06-24",
+    "title": "Optical device and photodetection system",
+    "priority": "2018-03-27"
+   },
+   {
+    "rank": 3,
+    "id": "US10877215B2",
+    "published": "2020-12-29",
+    "title": "Optical scanning device that includes waveguides",
+    "priority": "2016-09-29"
+   },
+   {
+    "rank": 4,
+    "id": "EP3614202B1",
+    "published": "2023-05-03",
+    "title": "Optical scanning device, optical receiving device, and optical detection system",
+    "priority": null
+   },
+   {
+    "rank": 5,
+    "id": "US10422990B2",
+    "published": "2019-09-24",
+    "title": "Optical scanning device that includes mirrors and optical waveguide region",
+    "priority": "2017-07-28"
+   },
+   {
+    "rank": 6,
+    "id": "US10133144B2",
+    "published": "2018-11-20",
+    "title": "Optical scanning device including waveguide array",
+    "priority": "2017-02-09"
+   },
+   {
+    "rank": 7,
+    "id": "US11835840B2",
+    "published": "2023-12-05",
+    "title": "Optical scanning device that includes waveguides",
+    "priority": "2016-09-29"
+   },
+   {
+    "rank": 8,
+    "id": "US11256043B2",
+    "published": "2022-02-22",
+    "title": "Optical device and photodetection system",
+    "priority": "2018-03-09"
+   },
+   {
+    "rank": 9,
+    "id": "US11435571B2",
+    "published": "2022-09-06",
+    "title": "Optical scanning device with dual spacing non-waveguide regions and dual intermediate regions adjacent a waveguide",
+    "priority": "2017-12-26"
+   },
+   {
+    "rank": 10,
+    "id": "US20200393547A1",
+    "published": "2020-12-17",
+    "title": "Optical device and photodetection system",
+    "priority": "2018-03-27"
+   },
+   {
+    "rank": 11,
+    "id": "US20200379314A1",
+    "published": "2020-12-03",
+    "title": "Optical device and photodetection system",
+    "priority": "2018-03-22"
+   },
+   {
+    "rank": 12,
+    "id": "US11126059B2",
+    "published": "2021-09-21",
+    "title": "Optical device",
+    "priority": "2017-12-28"
+   },
+   {
+    "rank": 13,
+    "id": "US20190049562A1",
+    "published": "2019-02-14",
+    "title": "Optical scanning device that includes mirrors and optical waveguide region",
+    "priority": "2017-08-08"
+   },
+   {
+    "rank": 14,
+    "id": "EP3764135B1",
+    "published": "2023-11-01",
+    "title": "Optical device and optical detection system",
+    "priority": "2018-03-09"
+   }
+  ]
+ },
+ {
+  "id": "US11476042B2",
+  "title": "Coil component",
+  "priority": "2018-04-09",
+  "family": [
+   "CN110364338A",
+   "JP2019186371A",
+   "US11476042B2",
+   "US20190311847A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "US11009574B2",
+    "published": "2021-05-18",
+    "title": "Coil array component",
+    "priority": "2018-07-25"
+   },
+   {
+    "rank": 2,
+    "id": "US11694834B2",
+    "published": "2023-07-04",
+    "title": "Coil array component",
+    "priority": "2018-07-25"
+   },
+   {
+    "rank": 3,
+    "id": "JP7291477B2",
+    "published": "2023-06-15",
+    "title": "coil parts",
+    "priority": "2018-04-09"
+   },
+   {
+    "rank": 4,
+    "id": "JP7235088B2",
+    "published": "2023-03-08",
+    "title": "Multilayer electronic component",
+    "priority": "2018-10-05"
+   },
+   {
+    "rank": 5,
+    "id": "US11646147B2",
+    "published": "2023-05-09",
+    "title": "Coil component",
+    "priority": "2019-05-23"
+   },
+   {
+    "rank": 6,
+    "id": "KR102019921B1",
+    "published": "2019-09-11",
+    "title": "Power inductor and method of manufacturing the same",
+    "priority": "2017-12-15"
+   },
+   {
+    "rank": 7,
+    "id": "CN108735428B",
+    "published": "2022-05-31",
+    "title": "Coil parts",
+    "priority": "2017-04-19"
+   },
+   {
+    "rank": 8,
+    "id": "JP6977694B2",
+    "published": "2021-12-08",
+    "title": "Laminated coil array",
+    "priority": "2018-10-05"
+   },
+   {
+    "rank": 9,
+    "id": "US20190311842A1",
+    "published": "2019-10-10",
+    "title": "Coil component",
+    "priority": "2018-04-09"
+   },
+   {
+    "rank": 10,
+    "id": "JP2020061409A",
+    "published": "2020-04-16",
+    "title": "Multilayer electronic component",
+    "priority": "2018-10-05"
+   },
+   {
+    "rank": 11,
+    "id": "JP7444146B2",
+    "published": "2024-03-06",
+    "title": "coil parts",
+    "priority": "2021-08-05"
+   },
+   {
+    "rank": 12,
+    "id": "CN114446575A",
+    "published": "2022-05-06",
+    "title": "Coil component",
+    "priority": "2020-11-05"
+   },
+   {
+    "rank": 13,
+    "id": "US20190311847A1",
+    "published": "2019-10-10",
+    "title": "Coil component",
+    "priority": null
+   },
+   {
+    "rank": 14,
+    "id": "WO2018235550A1",
+    "published": "2018-12-27",
+    "title": "Coil parts",
+    "priority": "2017-06-19"
+   },
+   {
+    "rank": 15,
+    "id": "JP2022137227A",
+    "published": "2022-09-21",
+    "title": "coil parts",
+    "priority": "2019-03-26"
+   },
+   {
+    "rank": 16,
+    "id": "KR102105397B1",
+    "published": "2020-04-28",
+    "title": "Chip electronic component and board having the same mounted thereon",
+    "priority": "2014-12-08"
+   },
+   {
+    "rank": 17,
+    "id": "US11600426B2",
+    "published": "2023-03-07",
+    "title": "DC-DC converter multilayer coil array and DC-DC converter",
+    "priority": "2018-10-05"
+   },
+   {
+    "rank": 18,
+    "id": "CN116453826A",
+    "published": "2023-07-18",
+    "title": "coil parts",
+    "priority": "2022-01-14"
+   },
+   {
+    "rank": 19,
+    "id": "CN116895430B",
+    "published": "2026-04-21",
+    "title": "Coil components and methods for manufacturing coil components",
+    "priority": "2022-03-30"
+   }
+  ]
+ },
+ {
+  "id": "US11764682B2",
+  "title": "Buck converter with quick response mechanism and method thereof",
+  "priority": "2021-10-24",
+  "family": [
+   "CN116015056A",
+   "CN116015056B",
+   "US11764682B2",
+   "US20230127211A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "KR100953362B1",
+    "published": "2010-04-20",
+    "title": "Current Mode Controlled Switching Regulator and Its Operation Control Method",
+    "priority": null
+   },
+   {
+    "rank": 2,
+    "id": "JP5504685B2",
+    "published": "2014-05-28",
+    "title": "Switching regulator and operation control method thereof",
+    "priority": null
+   },
+   {
+    "rank": 3,
+    "id": "US8810227B2",
+    "published": "2014-08-19",
+    "title": "System and method for controlling a switched-mode power supply",
+    "priority": null
+   },
+   {
+    "rank": 4,
+    "id": "US8063615B2",
+    "published": "2011-11-22",
+    "title": "Synchronous rectifier control for synchronous boost converter",
+    "priority": null
+   },
+   {
+    "rank": 5,
+    "id": "US9093909B2",
+    "published": "2015-07-28",
+    "title": "Switching mode power supply and the method thereof",
+    "priority": null
+   },
+   {
+    "rank": 6,
+    "id": "US8129975B2",
+    "published": "2012-03-06",
+    "title": "Synchronous rectifying DC-DC converter",
+    "priority": null
+   },
+   {
+    "rank": 7,
+    "id": "US20120286750A1",
+    "published": "2012-11-15",
+    "title": "Switching regulators with adaptive clock generators and associated methods of control",
+    "priority": null
+   },
+   {
+    "rank": 8,
+    "id": "US10056830B2",
+    "published": "2018-08-21",
+    "title": "Control scheme for DC-DC power converters with ultra-fast dynamic response",
+    "priority": null
+   },
+   {
+    "rank": 9,
+    "id": "EP2283569A1",
+    "published": "2011-02-16",
+    "title": "Current-mode control switching regulator and operations control method thereof",
+    "priority": null
+   },
+   {
+    "rank": 10,
+    "id": "US12170482B2",
+    "published": "2024-12-17",
+    "title": "Control circuit for switching converter with minimum on-time and off-time control and wide duty range",
+    "priority": "2021-08-30"
+   },
+   {
+    "rank": 11,
+    "id": "US20120119720A1",
+    "published": "2012-05-17",
+    "title": "Load Transient Booster",
+    "priority": null
+   },
+   {
+    "rank": 12,
+    "id": "EP3503392B1",
+    "published": "2024-10-30",
+    "title": "Ripple generation device for a constant on-time voltage regulator",
+    "priority": "2017-12-21"
+   },
+   {
+    "rank": 13,
+    "id": "JP2020065402A",
+    "published": "2020-04-23",
+    "title": "Switching regulator",
+    "priority": null
+   },
+   {
+    "rank": 14,
+    "id": "US8164319B2",
+    "published": "2012-04-24",
+    "title": "System and method for adapting clocking pulse widths for DC-to-DC converters",
+    "priority": null
+   },
+   {
+    "rank": 15,
+    "id": "CN109256948B",
+    "published": "2021-06-22",
+    "title": "Switching regulator",
+    "priority": null
+   },
+   {
+    "rank": 16,
+    "id": "CN110391738A",
+    "published": "2019-10-29",
+    "title": "Pulse width modulating control circuit and turn-on time signal generating method",
+    "priority": null
+   },
+   {
+    "rank": 17,
+    "id": "CN104953836A",
+    "published": "2015-09-30",
+    "title": "Boost converter circuit and boost converter circuit control method",
+    "priority": null
+   },
+   {
+    "rank": 18,
+    "id": "EP3312982B1",
+    "published": "2021-07-28",
+    "title": "Step-up/step-down dc/dc converter",
+    "priority": null
+   },
+   {
+    "rank": 19,
+    "id": "US12355355B2",
+    "published": "2025-07-08",
+    "title": "Switching power converter circuit and conversion control circuit and method thereof",
+    "priority": "2022-09-20"
+   },
+   {
+    "rank": 20,
+    "id": "US20230127211A1",
+    "published": "2023-04-27",
+    "title": "Buck Converter with Quick Response Mechanism and Method Thereof",
+    "priority": null
+   },
+   {
+    "rank": 21,
+    "id": "US20100123444A1",
+    "published": "2010-05-20",
+    "title": "Accelerated response to load transients in pfm dc-to-dc converters",
+    "priority": null
+   },
+   {
+    "rank": 22,
+    "id": "TWI792805B",
+    "published": "2023-02-11",
+    "title": "Buck converter and operating method of buck converter, maximum quick response signal generator and operating method of maximum quick response signal generator",
+    "priority": "2021-10-24"
+   },
+   {
+    "rank": 23,
+    "id": "CN106533172B",
+    "published": "2023-11-14",
+    "title": "DC voltage-reducing voltage stabilizer and pulse frequency modulation control circuit and method thereof",
+    "priority": "2016-12-08"
+   },
+   {
+    "rank": 24,
+    "id": "US10673330B2",
+    "published": "2020-06-02",
+    "title": "Switching regulator with a frequency characteristics separation circuit and a phase compensation circuit",
+    "priority": null
+   },
+   {
+    "rank": 25,
+    "id": "US20140306670A1",
+    "published": "2014-10-16",
+    "title": "System and method for providing fast transient response with dynamic switching frequency adjustment",
+    "priority": null
+   }
+  ]
+ },
+ {
+  "id": "US11103692B2",
+  "title": "Electro-stimulation device for innervation of the external ear canal",
+  "priority": "2016-06-10",
+  "family": [
+   "CN109310858A",
+   "CN109310858B",
+   "EP3468658A1",
+   "EP3468658B1",
+   "ES2927265T3",
+   "JP2019517381A",
+   "JP7082116B2",
+   "US11103692B2",
+   "US20190151646A1",
+   "WO2017213601A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "EP3468658B1",
+    "published": "2022-07-27",
+    "title": "Electro-stimulation device for innervation of the external ear canal",
+    "priority": null
+   },
+   {
+    "rank": 2,
+    "id": "CN109069820B",
+    "published": "2022-09-09",
+    "title": "Method and apparatus for transcutaneously applying electrical stimulation to a head region with high impedance",
+    "priority": "2016-04-14"
+   },
+   {
+    "rank": 3,
+    "id": "US20230248977A1",
+    "published": "2023-08-10",
+    "title": "Automatic therapy adjustment based on internal and external sensing",
+    "priority": "2022-02-10"
+   },
+   {
+    "rank": 4,
+    "id": "US7209787B2",
+    "published": "2007-04-24",
+    "title": "Apparatus and method for closed-loop intracranial stimulation for optimal control of neurological disease",
+    "priority": null
+   },
+   {
+    "rank": 5,
+    "id": "CA2594478C",
+    "published": "2013-06-25",
+    "title": "Device for transcutaneous stimulation of a nerve of the human body",
+    "priority": null
+   },
+   {
+    "rank": 6,
+    "id": "US9113801B2",
+    "published": "2015-08-25",
+    "title": "Methods and systems for continuous EEG monitoring",
+    "priority": null
+   },
+   {
+    "rank": 7,
+    "id": "EP3693053A1",
+    "published": "2020-08-12",
+    "title": "Auricular neurostimulation device and system",
+    "priority": "2019-11-20"
+   },
+   {
+    "rank": 8,
+    "id": "US11247047B2",
+    "published": "2022-02-15",
+    "title": "Electro-stimulation system for muscle location identification and therapeutic response enhancement",
+    "priority": "2016-03-09"
+   },
+   {
+    "rank": 9,
+    "id": "US12496445B2",
+    "published": "2025-12-16",
+    "title": "Non-invasive stimulation system for synchronous stimulation of sternocleidomastoid muscles and cutaneous cervical nerve branches with autonomic connections",
+    "priority": "2019-12-17"
+   },
+   {
+    "rank": 10,
+    "id": "US20030083716A1",
+    "published": "2003-05-01",
+    "title": "Intelligent brain pacemaker for real-time monitoring and controlling of epileptic seizures",
+    "priority": null
+   },
+   {
+    "rank": 11,
+    "id": "US20110166624A1",
+    "published": "2011-07-07",
+    "title": "Device for the transdermal stimulation of a nerve of the human body",
+    "priority": null
+   },
+   {
+    "rank": 12,
+    "id": "WO2005062829A3",
+    "published": "2005-10-06",
+    "title": "Skull-mounted electrical stimulation system and method for treating patients",
+    "priority": null
+   },
+   {
+    "rank": 13,
+    "id": "WO2007089394A2",
+    "published": "2007-08-09",
+    "title": "Controlling neuromodulation using stimulus modalities",
+    "priority": null
+   },
+   {
+    "rank": 14,
+    "id": "US20240252820A1",
+    "published": "2024-08-01",
+    "title": "System and method for peripheral nerve stimulation",
+    "priority": "2020-06-19"
+   },
+   {
+    "rank": 15,
+    "id": "US20250249244A1",
+    "published": "2025-08-07",
+    "title": "System and method for peripheral nerve stimulation",
+    "priority": "2022-10-26"
+   },
+   {
+    "rank": 16,
+    "id": "WO2024093757A1",
+    "published": "2024-05-10",
+    "title": "Neurostimulation device and system for transcutaneous auricular branch vagus nerve stimulation",
+    "priority": null
+   },
+   {
+    "rank": 17,
+    "id": "US20250325811A1",
+    "published": "2025-10-23",
+    "title": "Vestibular stimulation for treatment of motor disorders",
+    "priority": "2022-05-18"
+   }
+  ]
+ },
+ {
+  "id": "US11470169B2",
+  "title": "Wrapping continuation tokens to support paging for multiple servers across different geolocations",
+  "priority": "2017-08-28",
+  "family": [
+   "AU2018324490A1",
+   "AU2018324490B2",
+   "CA3073068A1",
+   "CA3073068C",
+   "CN111066307A",
+   "CN111066307B",
+   "EP3676723A1",
+   "EP3676723B1",
+   "US10701161B2",
+   "US11470169B2",
+   "US20190068725A1",
+   "US20200287979A1",
+   "WO2019046083A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "US11706205B2",
+    "published": "2023-07-18",
+    "title": "Extending single-sign-on to relying parties of federated logon providers",
+    "priority": "2017-08-17"
+   },
+   {
+    "rank": 2,
+    "id": "US11438421B2",
+    "published": "2022-09-06",
+    "title": "Accessing resources in a remote access or cloud-based network environment",
+    "priority": "2018-08-28"
+   },
+   {
+    "rank": 3,
+    "id": "US10701082B2",
+    "published": "2020-06-30",
+    "title": "Application with multiple operation modes",
+    "priority": "2013-03-29"
+   },
+   {
+    "rank": 4,
+    "id": "US11748312B2",
+    "published": "2023-09-05",
+    "title": "Sharing of data with applications",
+    "priority": "2019-01-15"
+   },
+   {
+    "rank": 5,
+    "id": "US20190098096A1",
+    "published": "2019-03-28",
+    "title": "Managing Browser Session Navigation Between One Or More Browsers",
+    "priority": "2017-09-28"
+   },
+   {
+    "rank": 6,
+    "id": "US10846463B2",
+    "published": "2020-11-24",
+    "title": "Document object model (DOM) element location platform",
+    "priority": "2018-08-01"
+   },
+   {
+    "rank": 7,
+    "id": "US11770454B2",
+    "published": "2023-09-26",
+    "title": "Native application integration for enhanced remote desktop experiences",
+    "priority": "2020-12-14"
+   },
+   {
+    "rank": 8,
+    "id": "US11722461B2",
+    "published": "2023-08-08",
+    "title": "Connecting client devices to anonymous sessions via helpers",
+    "priority": "2018-05-11"
+   },
+   {
+    "rank": 9,
+    "id": "US11681506B2",
+    "published": "2023-06-20",
+    "title": "Transforming validated user interface layouts using inter-platform design mapping data",
+    "priority": "2019-04-08"
+   },
+   {
+    "rank": 10,
+    "id": "US20200145404A1",
+    "published": "2020-05-07",
+    "title": "Local Mapped Accounts in Virtual Desktops",
+    "priority": "2018-11-02"
+   },
+   {
+    "rank": 11,
+    "id": "US20190034652A1",
+    "published": "2019-01-31",
+    "title": "Scrubbing Log Files Using Scrubbing Engines",
+    "priority": "2017-07-27"
+   },
+   {
+    "rank": 12,
+    "id": "US20200287979A1",
+    "published": "2020-09-10",
+    "title": "Wrapping continuation tokens to support paging for multiple servers across different geolocations",
+    "priority": null
+   },
+   {
+    "rank": 13,
+    "id": "US11385946B2",
+    "published": "2022-07-12",
+    "title": "Real-time file system event mapping to cloud events",
+    "priority": "2018-06-29"
+   },
+   {
+    "rank": 14,
+    "id": "US10721719B2",
+    "published": "2020-07-21",
+    "title": "Optimizing caching of data in a network of nodes using a data mapping table by storing data requested at a cache location internal to a server node and updating the mapping table at a shared cache external to the server node",
+    "priority": "2017-06-20"
+   },
+   {
+    "rank": 15,
+    "id": "US20230134243A1",
+    "published": "2023-05-04",
+    "title": "Dynamic Use Of Secondary Devices During a Virtual Session",
+    "priority": "2021-10-29"
+   }
+  ]
+ },
+ {
+  "id": "US11011279B2",
+  "title": "Alternative circulation cooling method for emergency core cooling system, and nuclear power plant",
+  "priority": "2015-10-02",
+  "family": [
+   "JP2017067725A",
+   "JP6657734B2",
+   "US11011279B2",
+   "US12136496B2",
+   "US20170098482A1",
+   "US20210151208A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "US12136496B2",
+    "published": "2024-11-05",
+    "title": "Alternative circulation cooling system for emergency core cooling system, and nuclear power plant",
+    "priority": null
+   },
+   {
+    "rank": 2,
+    "id": "CN101521049B",
+    "published": "2012-07-18",
+    "title": "Passive cooling and depressurization system and pressurized water nuclear power plant",
+    "priority": null
+   },
+   {
+    "rank": 3,
+    "id": "US9697914B2",
+    "published": "2017-07-04",
+    "title": "Nuclear power plant and passive containment cooling system",
+    "priority": "2012-06-29"
+   },
+   {
+    "rank": 4,
+    "id": "US8817941B2",
+    "published": "2014-08-26",
+    "title": "Pressurized water reactor plant",
+    "priority": null
+   },
+   {
+    "rank": 5,
+    "id": "US8976920B2",
+    "published": "2015-03-10",
+    "title": "Nuclear power plant using nanoparticles in emergency systems and related method",
+    "priority": null
+   },
+   {
+    "rank": 6,
+    "id": "KR101463440B1",
+    "published": "2014-11-21",
+    "title": "Passive safety system and nuclear power plant having the same",
+    "priority": null
+   },
+   {
+    "rank": 7,
+    "id": "US10529457B2",
+    "published": "2020-01-07",
+    "title": "Defense in depth safety paradigm for nuclear reactor",
+    "priority": "2012-04-17"
+   },
+   {
+    "rank": 8,
+    "id": "US20020101951A1",
+    "published": "2002-08-01",
+    "title": "Boiling water reactor nuclear power plant",
+    "priority": null
+   },
+   {
+    "rank": 9,
+    "id": "KR101434532B1",
+    "published": "2014-08-27",
+    "title": "Passive Safety Injection System using Safety Injection Tank",
+    "priority": null
+   },
+   {
+    "rank": 10,
+    "id": "JP2014513280A",
+    "published": "2014-05-29",
+    "title": "Energy core cooling system for pressurized water reactors",
+    "priority": null
+   },
+   {
+    "rank": 11,
+    "id": "US11646123B2",
+    "published": "2023-05-09",
+    "title": "Three-way valve operational to both transfer steam to a decontamination water tank under one accident situation and discharge the steam to atmosphere under a different accident situation",
+    "priority": "2017-12-19"
+   },
+   {
+    "rank": 12,
+    "id": "CN104766637B",
+    "published": "2017-03-29",
+    "title": "Safety Injection integrated system",
+    "priority": "2015-04-01"
+   },
+   {
+    "rank": 13,
+    "id": "WO2014048290A1",
+    "published": "2014-04-03",
+    "title": "Combined active and passive reactor cavity water injection cooling system",
+    "priority": null
+   },
+   {
+    "rank": 14,
+    "id": "US20110249784A1",
+    "published": "2011-10-13",
+    "title": "Driving system of relief safety valve",
+    "priority": null
+   },
+   {
+    "rank": 15,
+    "id": "JP5738665B2",
+    "published": "2015-06-24",
+    "title": "Reactor heat removal system",
+    "priority": null
+   },
+   {
+    "rank": 16,
+    "id": "KR20060020756A",
+    "published": "2006-03-07",
+    "title": "Integrated pressurized water reactor with various emergency cooling facilities and its operation method",
+    "priority": null
+   },
+   {
+    "rank": 17,
+    "id": "KR102214119B1",
+    "published": "2021-02-10",
+    "title": "Coolant recirculation system of nuclear power plant",
+    "priority": "2019-01-22"
+   },
+   {
+    "rank": 18,
+    "id": "JP5844319B2",
+    "published": "2016-01-13",
+    "title": "Emergency core cooling backup equipment",
+    "priority": "2013-08-23"
+   },
+   {
+    "rank": 19,
+    "id": "KR102660990B1",
+    "published": "2024-04-25",
+    "title": "Passive Emergency Core Cooling System of Nuclear power Plant and Cooling Method using the same",
+    "priority": "2022-05-18"
+   }
+  ]
+ },
+ {
+  "id": "US11136989B2",
+  "title": "Impeller for centrifugal radial pump",
+  "priority": "2019-08-26",
+  "family": [
+   "US11136989B2",
+   "US20210062819A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "US20210062819A1",
+    "published": "2021-03-04",
+    "title": "Impeller for centrifugal radial pump",
+    "priority": null
+   },
+   {
+    "rank": 2,
+    "id": "US6676366B2",
+    "published": "2004-01-13",
+    "title": "Submersible pump impeller design for lifting gaseous fluid",
+    "priority": null
+   },
+   {
+    "rank": 3,
+    "id": "US8801360B2",
+    "published": "2014-08-12",
+    "title": "Centrifugal pump with thrust balance holes in diffuser",
+    "priority": null
+   },
+   {
+    "rank": 4,
+    "id": "CN108350907A",
+    "published": "2018-07-31",
+    "title": "Low cavitation erosion impeller and pump",
+    "priority": null
+   },
+   {
+    "rank": 5,
+    "id": "US20200325901A1",
+    "published": "2020-10-15",
+    "title": "High viscosity pumping system and method of using same",
+    "priority": "2019-04-10"
+   },
+   {
+    "rank": 6,
+    "id": "KR102153561B1",
+    "published": "2020-09-08",
+    "title": "Centrifugal blood pump",
+    "priority": "2018-07-17"
+   },
+   {
+    "rank": 7,
+    "id": "US7070388B2",
+    "published": "2006-07-04",
+    "title": "Inducer with shrouded rotor for high speed applications",
+    "priority": null
+   },
+   {
+    "rank": 8,
+    "id": "CN108869397A",
+    "published": "2018-11-23",
+    "title": "Spiral case and centrifugal pump for centrifugal pump",
+    "priority": null
+   },
+   {
+    "rank": 9,
+    "id": "JP2020029797A",
+    "published": "2020-02-27",
+    "title": "One-side suction pump",
+    "priority": "2018-08-21"
+   },
+   {
+    "rank": 10,
+    "id": "US6474938B2",
+    "published": "2002-11-05",
+    "title": "Fuel pump for gas turbines",
+    "priority": null
+   },
+   {
+    "rank": 11,
+    "id": "US11959487B2",
+    "published": "2024-04-16",
+    "title": "Centrifugal slurry pump impeller",
+    "priority": "2020-09-30"
+   },
+   {
+    "rank": 12,
+    "id": "CN215058421U",
+    "published": "2021-12-07",
+    "title": "Impellers and Ventricular Assist Devices",
+    "priority": "2021-03-30"
+   },
+   {
+    "rank": 13,
+    "id": "US20110209346A1",
+    "published": "2011-09-01",
+    "title": "Method of setting performance characteristic of pump and method of manufacturing diffuser vane",
+    "priority": null
+   },
+   {
+    "rank": 14,
+    "id": "JP4874048B2",
+    "published": "2012-02-08",
+    "title": "Pump with axial balance system",
+    "priority": null
+   },
+   {
+    "rank": 15,
+    "id": "JP2000154796A",
+    "published": "2000-06-06",
+    "title": "Impeller",
+    "priority": null
+   },
+   {
+    "rank": 16,
+    "id": "EP0359731B1",
+    "published": "1994-03-02",
+    "title": "Impeller",
+    "priority": null
+   },
+   {
+    "rank": 17,
+    "id": "CN116350932B",
+    "published": "2026-01-02",
+    "title": "Pump body and ventricular assist device",
+    "priority": "2023-03-23"
+   },
+   {
+    "rank": 18,
+    "id": "CN117588442A",
+    "published": "2024-02-23",
+    "title": "Balance hole structure on single-stage pump impeller and its impeller",
+    "priority": "2023-12-22"
+   },
+   {
+    "rank": 19,
+    "id": "CN118998057A",
+    "published": "2024-11-22",
+    "title": "Compressor with a compressor body having a rotor with a rotor shaft",
+    "priority": "2024-08-02"
+   },
+   {
+    "rank": 20,
+    "id": "KR102479533B1",
+    "published": "2022-12-20",
+    "title": "Variable impeller for pump",
+    "priority": "2021-01-12"
+   },
+   {
+    "rank": 21,
+    "id": "JPH05272495A",
+    "published": "1993-10-19",
+    "title": "Manufacture of impeller for centrifugal compression device",
+    "priority": null
+   },
+   {
+    "rank": 22,
+    "id": "CN113153806A",
+    "published": "2021-07-23",
+    "title": "Impeller and ventricular assist device",
+    "priority": "2021-03-30"
+   },
+   {
+    "rank": 23,
+    "id": "US20050123413A1",
+    "published": "2005-06-09",
+    "title": "Radial piston pump",
+    "priority": null
+   },
+   {
+    "rank": 24,
+    "id": "RU2442909C2",
+    "published": "2012-02-20",
+    "title": "Multi-stage high-speed immersed impeller pump",
+    "priority": null
+   },
+   {
+    "rank": 25,
+    "id": "CN113757158A",
+    "published": "2021-12-07",
+    "title": "Balance drum structure for multistage shield pump",
+    "priority": "2021-08-18"
+   }
+  ]
+ },
+ {
+  "id": "US11249224B2",
+  "title": "Liquid crystal element, deflection element, and eyeglasses",
+  "priority": "2016-07-22",
+  "family": [
+   "CN109791317A",
+   "CN109791317B",
+   "EP3489739A1",
+   "EP3489739A4",
+   "EP3489739B1",
+   "JP6714282B2",
+   "JPWO2018016390A1",
+   "KR102141374B1",
+   "KR20190026933A",
+   "US10761245B2",
+   "US11249224B2",
+   "US11762129B2",
+   "US20190187339A1",
+   "US20200355853A1",
+   "US20220120942A1",
+   "WO2018016390A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "US11762129B2",
+    "published": "2023-09-19",
+    "title": "Liquid crystal element, deflection element, and eyeglasses",
+    "priority": null
+   },
+   {
+    "rank": 2,
+    "id": "KR102145930B1",
+    "published": "2020-08-19",
+    "title": "Liquid crystal devices, deflection devices, liquid crystal modules and electronic devices",
+    "priority": "2015-01-23"
+   },
+   {
+    "rank": 3,
+    "id": "JP5882203B2",
+    "published": "2016-03-09",
+    "title": "Tunable electro-optic liquid crystal lens and method of forming the lens",
+    "priority": null
+   },
+   {
+    "rank": 4,
+    "id": "US8937701B2",
+    "published": "2015-01-20",
+    "title": "Wave front analyzer having liquid-crystal microlenses",
+    "priority": null
+   },
+   {
+    "rank": 5,
+    "id": "KR101951319B1",
+    "published": "2019-02-22",
+    "title": "Varifocal lens",
+    "priority": "2012-02-07"
+   },
+   {
+    "rank": 6,
+    "id": "JPH10268305A",
+    "published": "1998-10-09",
+    "title": "Liquid crystal display device and manufacturing method thereof",
+    "priority": null
+   },
+   {
+    "rank": 7,
+    "id": "CN111830756A",
+    "published": "2020-10-27",
+    "title": "LCD lenses and LCD glasses",
+    "priority": "2019-04-19"
+   },
+   {
+    "rank": 8,
+    "id": "US12210247B2",
+    "published": "2025-01-28",
+    "title": "Liquid crystal element and eyeglasses",
+    "priority": "2021-07-02"
+   },
+   {
+    "rank": 9,
+    "id": "JP5205077B2",
+    "published": "2013-06-05",
+    "title": "Liquid crystal optical element",
+    "priority": null
+   },
+   {
+    "rank": 10,
+    "id": "CN108388025A",
+    "published": "2018-08-10",
+    "title": "Eyeglass and preparation method thereof, glasses and optical system",
+    "priority": "2018-03-09"
+   },
+   {
+    "rank": 11,
+    "id": "CN111290181B",
+    "published": "2022-08-19",
+    "title": "Automatic addressing laser scanning electrode structure, control method and manufacturing method",
+    "priority": "2019-10-23"
+   },
+   {
+    "rank": 12,
+    "id": "WO2026130341A1",
+    "published": "2026-06-25",
+    "title": "Optical structure, optical system, and display device",
+    "priority": "2024-12-16"
+   }
+  ]
+ },
+ {
+  "id": "US11725553B2",
+  "title": "Engine device",
+  "priority": "2016-04-26",
+  "family": [
+   "US11401845B2",
+   "US11725553B2",
+   "US20220316370A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "US11401845B2",
+    "published": "2022-08-02",
+    "title": "Engine device",
+    "priority": null
+   },
+   {
+    "rank": 2,
+    "id": "US20220316370A1",
+    "published": "2022-10-06",
+    "title": "Engine Device",
+    "priority": null
+   },
+   {
+    "rank": 3,
+    "id": "US20210231045A1",
+    "published": "2021-07-29",
+    "title": "Engine Device",
+    "priority": "2017-01-30"
+   },
+   {
+    "rank": 4,
+    "id": "CN117514456A",
+    "published": "2024-02-06",
+    "title": "engine unit",
+    "priority": "2016-04-08"
+   },
+   {
+    "rank": 5,
+    "id": "CN122190952A",
+    "published": "2026-06-12",
+    "title": "engine",
+    "priority": "2017-12-18"
+   },
+   {
+    "rank": 6,
+    "id": "US12618388B2",
+    "published": "2026-05-05",
+    "title": "Engine device",
+    "priority": "2016-04-08"
+   },
+   {
+    "rank": 7,
+    "id": "CN117145646A",
+    "published": "2023-12-01",
+    "title": "engine unit",
+    "priority": "2016-03-31"
+   },
+   {
+    "rank": 8,
+    "id": "JP2021152366A",
+    "published": "2021-09-30",
+    "title": "Engine device",
+    "priority": "2016-04-26"
+   },
+   {
+    "rank": 9,
+    "id": "JP6900154B2",
+    "published": "2021-07-07",
+    "title": "Engine equipment",
+    "priority": "2016-04-26"
+   },
+   {
+    "rank": 10,
+    "id": "JP7781823B2",
+    "published": "2025-12-08",
+    "title": "engine",
+    "priority": "2021-02-01"
+   },
+   {
+    "rank": 11,
+    "id": "JP6928426B2",
+    "published": "2021-09-01",
+    "title": "Engine equipment",
+    "priority": "2016-04-26"
+   },
+   {
+    "rank": 12,
+    "id": "JP7766055B2",
+    "published": "2025-11-07",
+    "title": "Engine equipment",
+    "priority": "2020-09-08"
+   },
+   {
+    "rank": 13,
+    "id": "JP2017187009A",
+    "published": "2017-10-12",
+    "title": "Engine equipment",
+    "priority": "2016-04-08"
+   },
+   {
+    "rank": 14,
+    "id": "JP6876377B2",
+    "published": "2021-05-26",
+    "title": "Engine equipment",
+    "priority": "2016-04-26"
+   },
+   {
+    "rank": 15,
+    "id": "JP7770485B2",
+    "published": "2025-11-14",
+    "title": "Engine equipment",
+    "priority": "2020-08-31"
+   },
+   {
+    "rank": 16,
+    "id": "JP2023138809A",
+    "published": "2023-10-02",
+    "title": "engine equipment",
+    "priority": "2020-12-14"
+   },
+   {
+    "rank": 17,
+    "id": "JP2020197218A",
+    "published": "2020-12-10",
+    "title": "Engine device",
+    "priority": "2020-09-08"
+   }
+  ]
+ },
+ {
+  "id": "US11483370B2",
+  "title": "Preprocessing sensor data for machine learning",
+  "priority": "2019-03-14",
+  "family": [
+   "US11483370B2",
+   "US20220053071A1",
+   "WO2020185234A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "US11983909B2",
+    "published": "2024-05-14",
+    "title": "Responding to machine learning requests from multiple clients",
+    "priority": "2019-03-14"
+   },
+   {
+    "rank": 2,
+    "id": "US20220053071A1",
+    "published": "2022-02-17",
+    "title": "Preprocessing sensor data for machine learning",
+    "priority": null
+   },
+   {
+    "rank": 3,
+    "id": "CN114091572B",
+    "published": "2024-11-29",
+    "title": "Model training method and device, data processing system and server",
+    "priority": "2021-10-26"
+   },
+   {
+    "rank": 4,
+    "id": "JP2018207222A",
+    "published": "2018-12-27",
+    "title": "Camera and parameter registration method",
+    "priority": null
+   },
+   {
+    "rank": 5,
+    "id": "CN114697212B",
+    "published": "2026-12-08",
+    "title": "Equipment parameter processing method, equipment, system and medium",
+    "priority": "2020-12-25"
+   },
+   {
+    "rank": 6,
+    "id": "CN108683877A",
+    "published": "2018-10-19",
+    "title": "Spark-based distributed massive video analysis system",
+    "priority": null
+   },
+   {
+    "rank": 7,
+    "id": "US20210089833A1",
+    "published": "2021-03-25",
+    "title": "Method and system for facilitating improved training of a supervised machine learning process",
+    "priority": "2019-09-24"
+   },
+   {
+    "rank": 8,
+    "id": "JP2018205900A",
+    "published": "2018-12-27",
+    "title": "Monitoring system and monitoring method",
+    "priority": null
+   },
+   {
+    "rank": 9,
+    "id": "CN116389492A",
+    "published": "2023-07-04",
+    "title": "Video analysis system, method, device, computer readable storage medium",
+    "priority": "2023-04-28"
+   },
+   {
+    "rank": 10,
+    "id": "US20220337809A1",
+    "published": "2022-10-20",
+    "title": "Video playing",
+    "priority": "2021-07-06"
+   },
+   {
+    "rank": 11,
+    "id": "CN110555334B",
+    "published": "2022-06-07",
+    "title": "Face feature determination method and device, storage medium and electronic equipment",
+    "priority": "2018-05-30"
+   },
+   {
+    "rank": 12,
+    "id": "US20200029106A1",
+    "published": "2020-01-23",
+    "title": "Object identification method and system, and device",
+    "priority": "2017-03-29"
+   },
+   {
+    "rank": 13,
+    "id": "US20210342575A1",
+    "published": "2021-11-04",
+    "title": "Cognitive enablement of presenters",
+    "priority": "2020-05-01"
+   },
+   {
+    "rank": 14,
+    "id": "US20220327663A1",
+    "published": "2022-10-13",
+    "title": "Video Super-Resolution using Deep Neural Networks",
+    "priority": "2021-04-13"
+   },
+   {
+    "rank": 15,
+    "id": "US20200019788A1",
+    "published": "2020-01-16",
+    "title": "Computer system, resource arrangement method thereof and image recognition method thereof",
+    "priority": "2018-07-13"
+   },
+   {
+    "rank": 16,
+    "id": "US11736455B1",
+    "published": "2023-08-22",
+    "title": "Techniques for performing video-based verification",
+    "priority": "2020-07-01"
+   },
+   {
+    "rank": 17,
+    "id": "US10832407B2",
+    "published": "2020-11-10",
+    "title": "Training a neural network adapter",
+    "priority": "2019-03-06"
+   },
+   {
+    "rank": 18,
+    "id": "CN116468914A",
+    "published": "2023-07-21",
+    "title": "Page comparison method, device, storage medium and electronic equipment",
+    "priority": "2023-04-21"
+   },
+   {
+    "rank": 19,
+    "id": "CN118784626B",
+    "published": "2025-01-28",
+    "title": "Security monitoring video transmission method, device, equipment and computer readable medium",
+    "priority": "2024-06-11"
+   },
+   {
+    "rank": 20,
+    "id": "CN117612054A",
+    "published": "2024-02-27",
+    "title": "Surveillance video processing method, processing device, electronic equipment and storage medium",
+    "priority": "2023-10-19"
+   },
+   {
+    "rank": 21,
+    "id": "CN113762013B",
+    "published": "2024-09-24",
+    "title": "Method and device for face recognition",
+    "priority": "2020-12-02"
+   },
+   {
+    "rank": 22,
+    "id": "WO2024006357A1",
+    "published": "2024-01-04",
+    "title": "User-customized computer vision event detection",
+    "priority": null
+   },
+   {
+    "rank": 23,
+    "id": "CN115908219A",
+    "published": "2023-04-04",
+    "title": "Face recognition method, device, equipment and storage medium",
+    "priority": "2022-12-29"
+   },
+   {
+    "rank": 24,
+    "id": "US12062103B2",
+    "published": "2024-08-13",
+    "title": "Predicting identity-of-interest data structures based on incident-identification data",
+    "priority": "2019-10-23"
+   }
+  ]
+ },
+ {
+  "id": "US11771298B2",
+  "title": "Ultrasonic cleaning apparatus",
+  "priority": "2018-12-21",
+  "family": [
+   "GB201821018D0",
+   "GB201910071D0",
+   "GB2580196A",
+   "GB2580196B",
+   "US11771298B2",
+   "US20200196827A1",
+   "US20230337890A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "US20230337890A1",
+    "published": "2023-10-26",
+    "title": "Method of ultrasonically cleaning a vessel",
+    "priority": null
+   },
+   {
+    "rank": 2,
+    "id": "US5091343A",
+    "published": "1992-02-25",
+    "title": "Container for holding equipment during sterilization",
+    "priority": null
+   },
+   {
+    "rank": 3,
+    "id": "CA2000968C",
+    "published": "1994-12-20",
+    "title": "Flexible ultrasonic cleaning bag",
+    "priority": null
+   },
+   {
+    "rank": 4,
+    "id": "US6203756B1",
+    "published": "2001-03-20",
+    "title": "Integrated cleaning sterilization process",
+    "priority": null
+   },
+   {
+    "rank": 5,
+    "id": "US6187266B1",
+    "published": "2001-02-13",
+    "title": "Integrated cleaning/sterilization process with lumen devices",
+    "priority": null
+   },
+   {
+    "rank": 6,
+    "id": "US5529750A",
+    "published": "1996-06-25",
+    "title": "Container with internal liquid distribution port for holding equipment with internal passages during sterilization",
+    "priority": null
+   },
+   {
+    "rank": 7,
+    "id": "TW201628547A",
+    "published": "2016-08-16",
+    "title": "Compact dishwasher",
+    "priority": null
+   },
+   {
+    "rank": 8,
+    "id": "US12759024B2",
+    "published": "2026-10-13",
+    "title": "Countertop apparatus for washing articles",
+    "priority": "2010-02-10"
+   },
+   {
+    "rank": 9,
+    "id": "DK201500058U1",
+    "published": "2015-04-29",
+    "title": "Disinfection and / or sterilizing device and use for washing, disinfecting and / or sterilizing",
+    "priority": null
+   },
+   {
+    "rank": 10,
+    "id": "US20080236621A1",
+    "published": "2008-10-02",
+    "title": "Integrated washer and sterilizer",
+    "priority": null
+   },
+   {
+    "rank": 11,
+    "id": "EP0397352B1",
+    "published": "1994-06-29",
+    "title": "Microbial decontamination",
+    "priority": null
+   },
+   {
+    "rank": 12,
+    "id": "US6645430B1",
+    "published": "2003-11-11",
+    "title": "Method and apparatus for processing device with fluid submersion",
+    "priority": null
+   },
+   {
+    "rank": 13,
+    "id": "WO2008121792A2",
+    "published": "2008-10-09",
+    "title": "Integrated washer and container sterilizer with lid control",
+    "priority": null
+   },
+   {
+    "rank": 14,
+    "id": "US20080240979A1",
+    "published": "2008-10-02",
+    "title": "Container sterilizer with lid control",
+    "priority": null
+   },
+   {
+    "rank": 15,
+    "id": "CN214285161U",
+    "published": "2021-09-28",
+    "title": "Disinfection is workstation for supply center",
+    "priority": "2020-12-10"
+   },
+   {
+    "rank": 16,
+    "id": "JP3751106B2",
+    "published": "2006-03-01",
+    "title": "Used medical device container, water supply device for the container, and cleaning case for the container",
+    "priority": null
+   },
+   {
+    "rank": 17,
+    "id": "CN222585086U",
+    "published": "2025-03-11",
+    "title": "Foldable steam sterilizing pot",
+    "priority": "2024-04-02"
+   },
+   {
+    "rank": 18,
+    "id": "CN214104339U",
+    "published": "2021-09-03",
+    "title": "Integrated feeding bottle nipple cleaning device",
+    "priority": "2020-11-19"
+   },
+   {
+    "rank": 19,
+    "id": "CN216779675U",
+    "published": "2022-06-21",
+    "title": "High-efficient multi-functional medical ultrasonic cleaner",
+    "priority": "2022-01-24"
+   },
+   {
+    "rank": 20,
+    "id": "CN215911044U",
+    "published": "2022-02-25",
+    "title": "Nursing teaching is with real device of instructing of nursing operation",
+    "priority": "2021-08-28"
+   },
+   {
+    "rank": 21,
+    "id": "WO2026234693A1",
+    "published": "2026-11-12",
+    "title": "A smart device and method for automated bottle cleaning, sterilization, and dispensing",
+    "priority": "2025-05-06"
+   },
+   {
+    "rank": 22,
+    "id": "JP2003070883A",
+    "published": "2003-03-11",
+    "title": "Method and apparatus for treating instruments by liquid immersion",
+    "priority": null
+   }
+  ]
+ },
+ {
+  "id": "US11528190B2",
+  "title": "Configuration data migration for distributed micro service-based network applications",
+  "priority": "2020-09-29",
+  "family": [
+   "US11528190B2",
+   "US20220103427A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "US20220103427A1",
+    "published": "2022-03-31",
+    "title": "Configuration data migration for distributed micro service-based network applications",
+    "priority": null
+   },
+   {
+    "rank": 2,
+    "id": "EP4054125B1",
+    "published": "2024-10-16",
+    "title": "Global network state management",
+    "priority": "2021-03-06"
+   },
+   {
+    "rank": 3,
+    "id": "US9819540B1",
+    "published": "2017-11-14",
+    "title": "Software defined network controller",
+    "priority": null
+   },
+   {
+    "rank": 4,
+    "id": "US9838268B1",
+    "published": "2017-12-05",
+    "title": "Distributed, adaptive controller for multi-domain networks",
+    "priority": null
+   },
+   {
+    "rank": 5,
+    "id": "EP2747355B1",
+    "published": "2017-02-15",
+    "title": "Aggregation network with centralized control",
+    "priority": null
+   },
+   {
+    "rank": 6,
+    "id": "US10200258B2",
+    "published": "2019-02-05",
+    "title": "Transaction integrity for network services configuration",
+    "priority": null
+   },
+   {
+    "rank": 7,
+    "id": "CN111817870B",
+    "published": "2021-12-21",
+    "title": "Method for managing a plurality of network devices, controller device and storage medium",
+    "priority": "2019-04-10"
+   },
+   {
+    "rank": 8,
+    "id": "US9634928B2",
+    "published": "2017-04-25",
+    "title": "Mesh network of simple nodes with centralized control",
+    "priority": null
+   },
+   {
+    "rank": 9,
+    "id": "US9413634B2",
+    "published": "2016-08-09",
+    "title": "Dynamic end-to-end network path setup across multiple network layers with network service chaining",
+    "priority": null
+   },
+   {
+    "rank": 10,
+    "id": "US11936520B2",
+    "published": "2024-03-19",
+    "title": "Edge controller with network performance parameter support",
+    "priority": "2020-12-28"
+   },
+   {
+    "rank": 11,
+    "id": "EP3654584A1",
+    "published": "2020-05-20",
+    "title": "Network controller subclusters for distributed compute deployments",
+    "priority": null
+   },
+   {
+    "rank": 12,
+    "id": "EP3979596A1",
+    "published": "2022-04-06",
+    "title": "Recomputation of multipaths in a segment routing-enabled network",
+    "priority": "2020-09-30"
+   },
+   {
+    "rank": 13,
+    "id": "US9794146B2",
+    "published": "2017-10-17",
+    "title": "Methods and systems for a monitoring device to execute commands on an attached switch",
+    "priority": null
+   },
+   {
+    "rank": 14,
+    "id": "CN119496650B",
+    "published": "2026-01-23",
+    "title": "Network slice isolation method, device, equipment and storage medium",
+    "priority": "2024-11-15"
+   },
+   {
+    "rank": 15,
+    "id": "US20260213969A1",
+    "published": "2026-07-23",
+    "title": "Optimizing controller driven multicast for scalability",
+    "priority": "2025-01-22"
+   }
+  ]
+ },
+ {
+  "id": "US11379593B2",
+  "title": "Storage monitoring",
+  "priority": "2017-08-16",
+  "family": [
+   "CN111279343A",
+   "CN111279343B",
+   "EP3669295A1",
+   "EP3669295A4",
+   "EP3669295B1",
+   "US11379593B2",
+   "US20210081543A1",
+   "WO2019035825A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "US10007795B1",
+    "published": "2018-06-26",
+    "title": "Detection and recovery of documents that have been compromised by malware",
+    "priority": "2014-02-13"
+   },
+   {
+    "rank": 2,
+    "id": "EP3374922B1",
+    "published": "2019-08-14",
+    "title": "Systems and methods for protecting backed-up data from ransomware attacks",
+    "priority": "2015-11-12"
+   },
+   {
+    "rank": 3,
+    "id": "US9965268B2",
+    "published": "2018-05-08",
+    "title": "Method and apparatus for preventing software version rollback",
+    "priority": "2015-07-07"
+   },
+   {
+    "rank": 4,
+    "id": "US10789361B2",
+    "published": "2020-09-29",
+    "title": "Ransomware attack remediation",
+    "priority": "2016-01-24"
+   },
+   {
+    "rank": 5,
+    "id": "US20170249483A1",
+    "published": "2017-08-31",
+    "title": "Information processing apparatus, information processing system, information processing method, and computer-readable medium",
+    "priority": "2016-02-26"
+   },
+   {
+    "rank": 6,
+    "id": "KR101699998B1",
+    "published": "2017-01-25",
+    "title": "Secure storage of temporary secrets",
+    "priority": null
+   },
+   {
+    "rank": 7,
+    "id": "US10831888B2",
+    "published": "2020-11-10",
+    "title": "Data recovery enhancement system",
+    "priority": "2018-01-19"
+   },
+   {
+    "rank": 8,
+    "id": "EP3669295B1",
+    "published": "2024-03-13",
+    "title": "Storage monitoring",
+    "priority": null
+   },
+   {
+    "rank": 9,
+    "id": "CN103946806B",
+    "published": "2017-06-16",
+    "title": "Devices, systems and methods for providing memory access control",
+    "priority": null
+   },
+   {
+    "rank": 10,
+    "id": "US20160299778A1",
+    "published": "2016-10-13",
+    "title": "System and method for enforcement of security controls on virtual machines throughout life cycle state changes",
+    "priority": null
+   },
+   {
+    "rank": 11,
+    "id": "US10346319B1",
+    "published": "2019-07-09",
+    "title": "Separate cryptographic keys for protecting different operations on data",
+    "priority": "2012-12-28"
+   },
+   {
+    "rank": 12,
+    "id": "US12124595B2",
+    "published": "2024-10-22",
+    "title": "Detecting unauthorized encryptions in data storage systems",
+    "priority": "2021-02-22"
+   },
+   {
+    "rank": 13,
+    "id": "US20240346143A1",
+    "published": "2024-10-17",
+    "title": "Tracking of files required for running malware processes",
+    "priority": "2023-04-14"
+   },
+   {
+    "rank": 14,
+    "id": "US12724891B2",
+    "published": "2026-09-01",
+    "title": "Cyber recovery forensics kit configured to send return malware",
+    "priority": "2022-10-04"
+   },
+   {
+    "rank": 15,
+    "id": "US20190377878A1",
+    "published": "2019-12-12",
+    "title": "Secure Drive",
+    "priority": "2018-06-12"
+   },
+   {
+    "rank": 16,
+    "id": "WO2021098968A1",
+    "published": "2021-05-27",
+    "title": "Device and method for ransomware decryption",
+    "priority": "2019-11-22"
+   },
+   {
+    "rank": 17,
+    "id": "KR101763184B1",
+    "published": "2017-08-01",
+    "title": "File recovery method using backup",
+    "priority": null
+   },
+   {
+    "rank": 18,
+    "id": "US10402346B2",
+    "published": "2019-09-03",
+    "title": "Information processing apparatus capable of backing up and restoring key for data encryption and method for controlling the same",
+    "priority": "2014-12-09"
+   },
+   {
+    "rank": 19,
+    "id": "US10261920B2",
+    "published": "2019-04-16",
+    "title": "Static image RAM drive",
+    "priority": "2016-09-16"
+   },
+   {
+    "rank": 20,
+    "id": "US12664276B2",
+    "published": "2026-06-23",
+    "title": "Malware detection via tracing calls rate to obtain file attributes",
+    "priority": "2023-04-03"
+   },
+   {
+    "rank": 21,
+    "id": "US10503898B2",
+    "published": "2019-12-10",
+    "title": "Method for defending against malware",
+    "priority": "2017-10-03"
+   },
+   {
+    "rank": 22,
+    "id": "KR101763189B1",
+    "published": "2017-08-01",
+    "title": "File recovery method using backup",
+    "priority": null
+   },
+   {
+    "rank": 23,
+    "id": "CN106096452B",
+    "published": "2019-06-25",
+    "title": "A kind of theft preventing method and device of terminal mirror image backup",
+    "priority": "2016-06-24"
+   },
+   {
+    "rank": 24,
+    "id": "US20260140829A1",
+    "published": "2026-05-21",
+    "title": "Checking backup data based on honeypot objects",
+    "priority": "2024-11-19"
+   }
+  ]
+ },
+ {
+  "id": "US11269072B2",
+  "title": "Land deformation measurement",
+  "priority": "2017-06-15",
+  "family": [
+   "CA3103364A1",
+   "EP3639054A1",
+   "GB201709525D0",
+   "US11269072B2",
+   "US20200394780A1",
+   "WO2018229485A1"
+  ],
+  "candidates": [
+   {
+    "rank": 1,
+    "id": "US20200394780A1",
+    "published": "2020-12-17",
+    "title": "Land deformation measurement",
+    "priority": null
+   }
+  ]
+ }
+]

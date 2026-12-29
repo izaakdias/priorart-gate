@@ -1,0 +1,20 @@
+{
+  "patents": 25,
+  "results": 401,
+  "EP": {
+    "family": 51,
+    "not_prior_art": 224,
+    "novelty_only": 5,
+    "full": 119,
+    "check": 2
+  },
+  "US": {
+    "family": 51,
+    "not_prior_art": 192,
+    "full": 156,
+    "check": 2
+  },
+  "different_answer_by_office": 41,
+  "citable_but_hidden_by_a_published_before_filter": 41,
+  "patents_affected": 17
+}
